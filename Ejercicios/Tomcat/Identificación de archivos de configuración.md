@@ -14,7 +14,8 @@ La carpeta `/opt/tomcat/conf` pertenece al usuario `tomcat` y solo es accesible 
 sudo ls -l /opt/tomcat/conf/
 ```
 
-![Listado de la carpeta conf](img/01-ls-conf.png)
+![Listado de la carpeta conf](<img width="1654" height="314" alt="image" src="https://github.com/user-attachments/assets/532d92b7-93ab-4f38-a99e-03196936b736" />
+)
 
 Para localizar los cuatro archivos en todo el sistema:
 
@@ -22,7 +23,8 @@ Para localizar los cuatro archivos en todo el sistema:
 sudo find / -type f \( -name server.xml -o -name web.xml -o -name tomcat-users.xml -o -name context.xml \) -path "*conf*" 2>/dev/null
 ```
 
-![Resultado del comando find](img/02-find-archivos.png)
+![Resultado del comando find](<img width="1671" height="329" alt="image" src="https://github.com/user-attachments/assets/36ed0b23-c99a-4b45-a5b6-65d476121b35" />
+)
 
 Rutas obtenidas:
 
@@ -56,7 +58,8 @@ Archivo principal. Define la arquitectura de Tomcat como una jerarquía de eleme
 sudo grep -n "Connector port" /opt/tomcat/conf/server.xml
 ```
 
-![Conector HTTP en server.xml](img/03-server-connector.png)
+![Conector HTTP en server.xml](<img width="870" height="118" alt="image" src="https://github.com/user-attachments/assets/dfc11297-b311-44ee-9c8e-8e884bcb7d3f" />
+)
 
 ### 2.2 `web.xml`: descriptor de despliegue global
 
@@ -74,7 +77,8 @@ Se aplica por defecto a **todas las aplicaciones**.
 sudo grep -n "session-timeout" /opt/tomcat/conf/web.xml
 ```
 
-![session-timeout en web.xml](img/04-web-session.png)
+![session-timeout en web.xml](<img width="897" height="63" alt="image" src="https://github.com/user-attachments/assets/0ef6c9ed-746b-4744-b201-3e29dfa505eb" />
+)
 
 ### 2.3 `tomcat-users.xml`: usuarios y roles
 
@@ -89,7 +93,11 @@ Base de datos de usuarios para autenticación (la usan Manager y Host Manager).
 sudo cat /opt/tomcat/conf/tomcat-users.xml
 ```
 
-![Contenido de tomcat-users.xml](img/05-tomcat-users.png)
+![Contenido de tomcat-users.xml](<img width="967" height="879" alt="image" src="https://github.com/user-attachments/assets/0256b705-2c17-4021-b6f2-7346a9903a5c" />
+)
+
+![Contenido de tomcat-users.xml](<img width="976" height="574" alt="image" src="https://github.com/user-attachments/assets/08251f55-1cb6-4a56-9f8c-5ce1239cc643" />
+)
 
 ### 2.4 `context.xml`: contexto por defecto
 
@@ -106,7 +114,8 @@ Configuración que se aplica a **todas las aplicaciones web**.
 sudo grep -n "WatchedResource" /opt/tomcat/conf/context.xml
 ```
 
-![WatchedResource en context.xml](img/06-context-watched.png)
+![WatchedResource en context.xml](<img width="886" height="114" alt="image" src="https://github.com/user-attachments/assets/5339cd26-a9e7-4e98-894f-fb7cebe2b678" />
+)
 
 ---
 
@@ -151,7 +160,8 @@ Comprobación de las relaciones:
 sudo grep -n "UserDatabase" /opt/tomcat/conf/server.xml
 ```
 
-![UserDatabase en server.xml](img/08-userdatabase.png)
+![UserDatabase en server.xml](<img width="849" height="245" alt="image" src="https://github.com/user-attachments/assets/9c1b0fc5-3338-4f0f-a106-f5a7890d764e" />
+)
 
 ---
 
