@@ -115,7 +115,7 @@ curl -s http://localhost:8080/holamundo/
 
 ### Evidencia
 
-![Aplicación en el navegador](img/12-navegador-holamundo.png)
+![Aplicación en el navegador](https://github.com/user-attachments/assets/e0b8c29a-05c5-447a-849d-1d235e1a0dd9)
 
 ---
 
