@@ -68,8 +68,6 @@ sudo chown tomcat:tomcat /opt/tomcat/webapps/holamundo.war
 
 Mensajes aparecidos en el log al copiar el WAR:
 
-![Log del despliegue](img/10-log-despliegue.png)
-
 Contenido de `webapps/` tras el despliegue (el `.war` y la carpeta descomprimida):
 
 ```bash
@@ -98,8 +96,6 @@ Código generado a partir del JSP tras la primera petición:
 ```bash
 sudo ls -R /opt/tomcat/work/Catalina/localhost/holamundo
 ```
-
-![JSP compilado en work]()
 
 ---
 
@@ -133,6 +129,3 @@ Tomcat detecta que el WAR ha desaparecido, repliega el contexto (`Undeploying co
 
 ---
 
-## 6. Conclusión
-
-_(Escribe aquí 3-4 líneas: qué ventaja tiene el despliegue automático, qué papel juegan `autoDeploy` y `unpackWARs` en `server.xml`, y qué diferencia hay entre `webapps/` y `work/`.)_
