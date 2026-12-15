@@ -138,8 +138,6 @@ flowchart TD
     AW -->|"sobrescribe"| W
 ```
 
-![Mapa de dependencias](img/07-mapa-dependencias.png)
-
 ### Explicación de las relaciones
 
 1. **server.xml → tomcat-users.xml:** el recurso `UserDatabase` de `<GlobalNamingResources>` apunta a `conf/tomcat-users.xml` y el `<Realm>` lo usa para autenticar.
